@@ -11,7 +11,7 @@
   "explorer.confirmDragAndDrop": false,
   "git.openRepositoryInParentFolders": "never",
   "editor.minimap.enabled": false,
-  "workbench.iconTheme": "a-file-icon-vscode",
+  "workbench.iconTheme": "material-icon-theme",
   "phpserver.ip": "localhost:8080",
   "workbench.editorAssociations": {
     "*.npy": "default",
@@ -53,4 +53,5 @@
   "claudeCode.preferredLocation": "panel",
   "workbench.layoutControl.enabled": false,
   "workbench.sideBar.location": "right",
+  "claudeCode.environmentVariables": [],
 }

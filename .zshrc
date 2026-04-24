@@ -18,7 +18,7 @@ source <(fzf --zsh)
 # set default editor for yazi
 export EDITOR="code"
 export VISUAL="code"
-export BROWSER="librewolf"
+export BROWSER="app.zen_browser.zen"
 
 # Path to your Oh My Zsh installation.
 export ZSH="$HOME/.oh-my-zsh"
@@ -84,6 +84,7 @@ alias cd='z'
 alias tm='tmux-session-creator'
 alias sus="sudo systemctl suspend"
 alias copy="wl-copy"
+alias setname="niri msg action set-workspace-name"
 
 # yazi file manager wrapper so that when i exit, my cwd is where i was last in yazi
 function y() {
@@ -93,3 +94,19 @@ function y() {
 	[ "$cwd" != "$PWD" ] && [ -d "$cwd" ] && builtin cd -- "$cwd"
 	rm -f -- "$tmp"
 }
+
+# >>> conda initialize >>>
+# !! Contents within this block are managed by 'conda init' !!
+__conda_setup="$('/home/aiden/miniconda3/bin/conda' 'shell.zsh' 'hook' 2> /dev/null)"
+if [ $? -eq 0 ]; then
+    eval "$__conda_setup"
+else
+    if [ -f "/home/aiden/miniconda3/etc/profile.d/conda.sh" ]; then
+        . "/home/aiden/miniconda3/etc/profile.d/conda.sh"
+    else
+        export PATH="/home/aiden/miniconda3/bin:$PATH"
+    fi
+fi
+unset __conda_setup
+# <<< conda initialize <<<
+

@@ -1,6 +1,8 @@
 
 # You can preview the config here
  
+
+mouse-scroll-multiplier = 1 
 confirm-close-surface = false
 clipboard-read = allow
 clipboard-paste-protection = false
